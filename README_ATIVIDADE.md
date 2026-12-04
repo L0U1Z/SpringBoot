@@ -1,4 +1,7 @@
 # Projeto Produtos - atividade MVC
+nome: Luiz Guilherme 
+
+nome: Alex Dias
 
 ## O que foi acrescentado
 - Cliente: id, nome, email e telefone.
